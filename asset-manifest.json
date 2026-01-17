@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/nara/static/css/main.d42b6960.css",
+    "main.js": "/nara/static/js/main.4861a4b0.js",
+    "static/js/453.19e38073.chunk.js": "/nara/static/js/453.19e38073.chunk.js",
+    "index.html": "/nara/index.html",
+    "main.d42b6960.css.map": "/nara/static/css/main.d42b6960.css.map",
+    "main.4861a4b0.js.map": "/nara/static/js/main.4861a4b0.js.map",
+    "453.19e38073.chunk.js.map": "/nara/static/js/453.19e38073.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d42b6960.css",
+    "static/js/main.4861a4b0.js"
+  ]
+}
